@@ -12,14 +12,14 @@ Some of these I work in; some I'm learning my way into. All of them shape how I 
 
 <table>
 <thead>
-<tr><th align="left">Layer / Paradigm</th><th align="left">Languages &amp; Tools</th><th align="left">Context</th><th align="left">Drawn to</th></tr>
+<tr><th align="left">Paradigm</th><th align="left">Languages &amp; Tools</th><th align="left">Context</th><th align="left">Drawn to</th></tr>
 </thead>
 <tbody>
-<tr><td>Systems &amp; Kernel</td><td>Rust,&nbsp;C,&nbsp;C++</td><td>Professional,&nbsp;Personal</td><td>Ownership, type-level invariants, allocator discipline, kernel isolation</td></tr>
+<tr><td>Systems</td><td>Rust,&nbsp;C,&nbsp;C++</td><td>Professional,&nbsp;Personal</td><td>Ownership, type-level invariants, allocator discipline, kernel isolation</td></tr>
 <tr><td>GPU &amp; Compute</td><td>CUDA,&nbsp;Vulkan,&nbsp;GLSL</td><td>Professional,&nbsp;Academic</td><td>Zero-copy vision pipelines, custom kernels, and synthetic data generation</td></tr>
-<tr><td>Research &amp; Perception</td><td>Python,&nbsp;Swift,&nbsp;LaTeX</td><td>Professional,&nbsp;Academic</td><td>Hierarchical perception, AR/XR, failure modes, and evaluation harnesses</td></tr>
-<tr><td>Verification &amp; Builds</td><td>Lean&nbsp;4,&nbsp;Verus,&nbsp;TLA+,&nbsp;Nix</td><td>Personal</td><td>Machine-checked specifications, deductive proofs, and reproducible builds</td></tr>
-<tr><td>Low-Level Security</td><td>x86‑64&nbsp;asm, ARM64&nbsp;asm</td><td>Personal</td><td>How memory-safety bugs turn into exploits and ruling them out</td></tr>
+<tr><td>Research</td><td>Python,&nbsp;Swift,&nbsp;LaTeX</td><td>Professional,&nbsp;Academic</td><td>Hierarchical perception, AR/XR, failure modes, and evaluation harnesses</td></tr>
+<tr><td>Verification &amp; FP</td><td>Lean&nbsp;4,&nbsp;Verus,&nbsp;TLA+,&nbsp;Haskell,&nbsp;Nix</td><td>Personal</td><td>Machine-checked proofs, algebraic data types, totality, and reproducible builds</td></tr>
+<tr><td>Security</td><td>x86‑64&nbsp;asm, ARM64&nbsp;asm</td><td>Personal</td><td>How memory-safety bugs turn into exploits and ruling them out</td></tr>
 </tbody>
 </table>
 
