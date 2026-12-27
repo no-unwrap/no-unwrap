@@ -4,8 +4,6 @@ I am a computer vision researcher learning to build secure, safety-critical perc
 
 As learned components enter the perception stack, different people usually own the models, their low-level systems, and the assurance that they work correctly. I am working to become an engineer who can be trusted with all three: from the model layer to the data layer to the kernel layer.
 
-⚙️ Safety Critical • No Unwrap ⚙️
-
 ## Philosophy
 
 Some of these I work in; some I'm learning my way into. All of them shape how I think about building software.
