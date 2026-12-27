@@ -1,14 +1,14 @@
 ## Focus
 
-I am a computer vision researcher learning to build secure, safety-critical systems—designed to be verified rather than just tested. Alongside my research, I explore low-level systems, GPU compute, and secure programming, examining how memory-safety bugs turn into exploits and how to design code that rules them out by construction.
+I am a computer vision researcher learning to build secure, safety-critical perception systems designed to be verified, not just tested. Alongside my research, I explore low-level systems, GPU compute, and secure programming, examining how memory-safety bugs turn into exploits and how to design code that rules them out by construction.
 
-As learned components enter the perception stack, the models, their low-level systems, and the assurance that they work correctly are usually held by different people. I am working to become an engineer who can be trusted with all three—from the model layer to the data layer to the kernel layer.
+As learned components enter the perception stack, different people usually own the models, their low-level systems, and the assurance that they work correctly. I am working to become an engineer who can be trusted with all three: from the model layer to the data layer to the kernel layer.
 
 ⚙️ Safety Critical • No Unwrap ⚙️
 
 ## Philosophy
 
-Some of these I work in, some I'm learning my way into. All of them shape how I think about building software.
+Some of these I work in; some I'm learning my way into. All of them shape how I think about building software.
 
 <table>
 <thead>
