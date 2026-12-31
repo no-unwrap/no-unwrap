@@ -1,8 +1,8 @@
-# Focus
+## Focus
 
 I am a computer vision researcher learning to build secure, safety-critical perception systems designed to be verified, not just tested. Alongside my research, I explore low-level systems, GPU compute, and secure programming, examining how memory-safety bugs turn into exploits and how to design code that rules them out by construction.
 
-# Philosophy
+## Philosophy
 
 As learned components enter the perception stack, different people usually own the models, their low-level systems, and the assurance that they work correctly. I am working to become an engineer who can be trusted with all three:
 
@@ -10,7 +10,7 @@ As learned components enter the perception stack, different people usually own t
 * **Data Layer:** Datasets, synthetic generation, zero-copy I/O, auditing, and logging.
 * **Kernel & Assurance Layer:** Deterministic systems, GPU kernels, allocator discipline, and proofs.
 
-# Repositories
+## Repositories
 
 | [`Research`](https://github.com/no-unwrap/Research) | [`Development`](https://github.com/no-unwrap/Development) |
 | :--- | :--- |
