@@ -27,3 +27,5 @@ Some of these I work in; some I'm learning my way into. All of them shape how I 
 - SPIN: Hierarchical Segmentation with Subpart Granularity in Natural Images. ECCV 2024. [paper](https://arxiv.org)
 - Interpreting COVID Lateral Flow Tests' Results with Foundation Models. CVPR Workshops 2024. [paper](https://thecvf.com)
 - Salient Object Detection for Images Taken by People with Vision Impairments. WACV 2024. [paper](https://thecvf.com)
+
+⚙️ Safety Critical • No Unwrap ⚙️
