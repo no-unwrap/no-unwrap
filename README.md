@@ -2,13 +2,15 @@
 
 I am a computer vision researcher learning to build secure, safety-critical perception systems designed to be verified, not just tested. Alongside my research, I explore low-level systems, GPU compute, and secure programming, examining how memory-safety bugs turn into exploits and how to design code that rules them out by construction.
 
-## Philosophy 
+## Philosophy
 
-As learned components enter the perception stack, different people usually own the models, their low-level systems, and the assurance that they work correctly. I am working to become an engineer who can be trusted with all three.
+As learned components enter the perception stack, different people usually own the models, their low-level systems, and the assurance that they work correctly. I am working to become an engineer who can be trusted with all three:
 
-* **Model Layer:** Hierarchical segmentation, salient object tracking, and failure-mode benchmarking in cluttered scenes (`Python`, `PyTorch`).
-* **Data & Compute Layer:** Zero-copy vision pipelines, real-time sensor simulation, and custom GPU kernels (`C++`, `CUDA`, `Vulkan`, `GLSL`).
-* **Kernel & Assurance Layer:** Allocator discipline, type-level invariants, and machine-checked proofs (`C23`, `Rust`, `Ada/SPARK`, `Lean 4`, `Verus`).
+* **Model Layer:** Architecture design, training, calibration, and systematic failure-mode evaluation (`Python`, `PyTorch`).
+* **Data Layer:** Dataset construction and engineering, annotation pipelines, synthetic data generation, and zero-copy ingestion (`Python`, `C++`, `CUDA`).
+* **Kernel Layer:** Deterministic systems programming, custom GPU compute kernels, allocator discipline, and hardware-aware execution (`C23`, `C++`, `Rust`, `CUDA`, `Vulkan`).
+* **Assurance Layer:** Type-level invariants, static analysis, race-free concurrency, and machine-checked verification (`Rust`, `Ada/SPARK`, `Lean 4`, `Verus`).
+
 
 ## Repositories
 
