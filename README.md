@@ -18,3 +18,16 @@ Some of these I work in; some I'm learning my way into. All of them shape how I 
 <tr><td>Security</td><td>x86‑64&nbsp;asm, ARM64&nbsp;asm</td><td>Personal</td><td>How memory-safety bugs turn into exploits and ruling them out</td></tr>
 </tbody>
 </table>
+
+### Repositories
+
+| [`no-unwrap/research`](https://github.com) | [`no-unwrap/development`](https://github.com) |
+| :--- | :--- |
+| Teardowns, derivations, and notes in math, physics, and architecture. | Portfolio projects with explicit error handling, testing, and verification. |
+| **[`no-unwrap/no-unwrap`](https://github.com)** | **[`no-unwrap/no-unwrap.github.io`](https://github.com)** |
+| Requests for Discussion: architecture proposals, design trade-offs, and notes. | Publications, essays, and projects in vision, systems, and verification. |
+## Repositories
+
+| [`no-unwrap/research`](https://github.com) | [`no-unwrap/development`](https://github.com) |
+| :--- | :--- |
+| Teardowns, derivations, and notes in math, physics, and architecture. | Portfolio projects with explicit error handling, testing, and verification. |
