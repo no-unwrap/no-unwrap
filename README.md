@@ -20,5 +20,3 @@ Some of these I work in; some I'm learning my way into. All of them shape how I 
 <tr><td>Security</td><td>x86‑64&nbsp;asm, ARM64&nbsp;asm</td><td>Personal</td><td>How memory-safety bugs turn into exploits and ruling them out</td></tr>
 </tbody>
 </table>
-
-⚙️ Safety Critical • No Unwrap ⚙️
