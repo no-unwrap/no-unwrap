@@ -17,5 +17,3 @@ As learned components enter the perception stack, different people usually own t
 | The research repo behind the @no_unwrap YouTube channel. Teardowns, derivations, and notes in math, physics, and architecture. | The development repo behind the @no_unwrap YouTube channel. Portfolio projects with explicit error handling, testing, and verification. |
 | **[`no-unwrap`](https://github.com/no-unwrap/no-unwrap)** | **[`no-unwrap.github.io`](https://github.com/no-unwrap/no-unwrap.github.io)** |
 | The RFD archive behind the @no_unwrap YouTube channel. Architecture proposals, design trade-offs, and engineering notes. | The website behind the @no_unwrap YouTube channel. Publications, essays, and projects in vision, systems, and verification. |
-
-[X](https://x.com/no_unwrap)
