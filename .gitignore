@@ -1,3 +1,6 @@
+# Local-only material
+/local/
+
 # Editor backups, swap files, and locks
 *~
 \#*#
