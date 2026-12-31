@@ -4,6 +4,8 @@ I am a computer vision researcher learning to build secure, safety-critical perc
 
 ## Philosophy 
 
+---
+
 As learned components enter the perception stack, different people usually own the models, their low-level systems, and the assurance that they work correctly. I am working to become an engineer who can be trusted with all three.
 
 Some of these I work in; some I'm learning my way into. All of them shape how I think about building software.
