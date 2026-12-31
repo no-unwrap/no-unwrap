@@ -6,11 +6,10 @@ I am a computer vision researcher learning to build secure, safety-critical perc
 
 As learned components enter the perception stack, different people usually own the models, their low-level systems, and the assurance that they work correctly. I am working to become an engineer who can be trusted with all three:
 
-* **Model Layer:** Architecture design, training, calibration, and systematic failure-mode evaluation (`Python`, `PyTorch`).
-* **Data Layer:** Dataset construction and engineering, annotation pipelines, synthetic data generation, and zero-copy ingestion (`Python`, `C++`, `CUDA`).
-* **Kernel Layer:** Deterministic systems programming, custom GPU compute kernels, allocator discipline, and hardware-aware execution (`C23`, `C++`, `Rust`, `CUDA`, `Vulkan`).
-* **Assurance Layer:** Type-level invariants, static analysis, race-free concurrency, and machine-checked verification (`Rust`, `Ada/SPARK`, `Lean 4`, `Verus`).
-
+* **Model Layer:** Architecture design, training, calibration, and systematic failure-mode evaluation.
+* **Data Layer:** Dataset engineering, annotation pipelines, synthetic data generation, and zero-copy ingestion.
+* **Kernel Layer:** Deterministic systems, custom GPU compute kernels, allocator discipline, and hardware-aware execution.
+* **Assurance Layer:** Type-level invariants, static analysis, race-free concurrency, and machine-checked verification.
 
 ## Repositories
 
