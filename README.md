@@ -11,10 +11,10 @@ As learned components enter the perception stack, different people usually own t
 * **Kernel Layer:** Deterministic systems, custom GPU compute kernels, allocator discipline, and hardware-aware execution.
 * **Assurance Layer:** Type-level invariants, static analysis, race-free concurrency, and machine-checked verification.
 
-## Repositories
+### Repositories
 
-| [`no-unwrap/research`](https://github.com) | [`no-unwrap/development`](https://github.com) |
+| [`no-unwrap/Research`](https://github.com/Research) | [`no-unwrap/Development`](https://github.com/Development) |
 | :--- | :--- |
 | Teardowns, derivations, and notes in math, physics, and architecture. | Portfolio projects with explicit error handling, testing, and verification. |
-| **[`no-unwrap/no-unwrap`](https://github.com)** | **[`no-unwrap/no-unwrap.github.io`](https://github.com)** |
+| **[`no-unwrap/no-unwrap`](https://github.com/no-unwrap/no-unwrap)** | **[`no-unwrap/no-unwrap.github.io`](https://github.com/no-unwrap/no-unwrap.github.io)** |
 | Requests for Discussion: architecture proposals, design trade-offs, and notes. | Publications, essays, and projects in vision, systems, and verification. |
