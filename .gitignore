@@ -1,0 +1,29 @@
+# Local-only material and nested repositories
+/local/
+
+# Editor backups, swap files, and locks
+*~
+\#*#
+.#*
+*.swp
+*.swo
+.DS_Store
+
+# Temporary diagram and PDF build artifacts
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.tmp
+
+# Local environments and scratch directories
+.env
+.venv/
+tmp/
+scratch/
+
+# Nix development environment
+.direnv/
+result
+result-*
