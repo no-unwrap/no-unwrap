@@ -4,10 +4,10 @@ I am a computer vision researcher learning to build secure, safety-critical perc
 
 ## Philosophy
 
-As learned components enter the perception stack, different people usually own the models, their low-level systems, and the assurance that they work correctly. I am working to become an engineer who can be trusted with all three:
+As learned components enter the perception stack, different people usually own the models, their low-level systems, and the assurance that they work correctly. I am working to become an engineer who can be trusted with all:
 
 * **Model Layer:** Architecture design, training, calibration, and systematic failure-mode evaluation.
-* **Data Layer:** Dataset engineering, annotation pipelines, synthetic data generation, and zero-copy ingestion.
+* **Data Layer:** Dataset construction and engineering, annotation pipelines, synthetic data generation, zero-copy ingestion, auditing, and logging.
 * **Kernel Layer:** Deterministic systems, custom GPU compute kernels, allocator discipline, and hardware-aware execution.
 * **Assurance Layer:** Type-level invariants, static analysis, race-free concurrency, and machine-checked verification.
 
