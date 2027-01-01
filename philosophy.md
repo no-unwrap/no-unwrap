@@ -5,8 +5,9 @@ for its claims. My aim is to understand the model, the data, the systems that
 execute it, and the assurance of the complete result. I learn by deriving an idea,
 building it, inspecting how it behaves, and revising it when the evidence requires it.
 
-The [standards](standards/) carry these principles into practice through shared
-defaults and language-specific rules.
+These principles are the shared baseline. Language and project standards inherit
+that baseline and may only tighten it. Develop each standard alongside the project,
+adding rules as their purpose and trade-offs become clear through the work.
 
 ## Engineering principles
 
@@ -95,6 +96,7 @@ private datasets or access to outside services.
 
 Use type checking, static analysis, sanitizers, coverage, property-based tests,
 fuzzing, model checking, or proofs where they establish something the project needs.
+Use strict compiler and analysis settings, and treat warnings as errors.
 State the property each check supports and its assumptions. Coverage is a measure
 of execution, not a complete correctness argument. A proof applies to its model
 and obligations; tests establish behavior for the cases actually exercised.
@@ -127,7 +129,7 @@ I apply these standards to work I maintain, with adoption scoped to the project
 being changed. I respect upstream sources, generated files, and the project's
 existing rules. A technical debt item names the affected behavior and the evidence or work
 needed to resolve it; a suppressed diagnostic does not resolve the underlying issue.
-Where a deviation is necessary, state its reason and limits, and make it reviewable.
+Changes to an inherited requirement belong at the level that defines it.
 
 I keep private project names, designs, inventories, and research records in their
 private repositories. An ignored directory inside a public repository is not an
