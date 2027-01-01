@@ -9,6 +9,77 @@ These principles are the shared baseline. Language and project standards inherit
 that baseline and may only tighten it. Develop each standard alongside the project,
 adding rules as their purpose and trade-offs become clear through the work.
 
+## Shared rules
+
+### Layout and names
+
+| Rule                 | Baseline                                              |
+| -------------------- | ----------------------------------------------------- |
+| Line length          | 100 columns for code, comments, and documentation     |
+| Indentation          | 4 spaces, no tabs, subject to the fixed rules below   |
+| Encoding and endings | UTF-8, LF, one final newline, no trailing whitespace  |
+| Wrapped lists        | One item per line; trailing commas where allowed      |
+| Imports              | One name per import line where the language allows it |
+
+Use the language's formatter. The fixed exceptions are Go's tabs, Elixir's
+2-space formatting, Makefile recipe tabs, Lisp's structural alignment, and
+2-space nesting for YAML and Markdown lists. The 100-column limit still applies.
+
+- Use descriptive whole-word names and the language's normal casing. No one-letter
+  names or opaque abbreviations. Name files for their contents in an importable form.
+- Document every public module, type, and function. Comments explain why; remove
+  commented-out code. Keep the licence at the root, without per-file copyright lines.
+
+### Types, errors, and state
+
+- Type every parameter, return value, and field where the language supports it.
+  Validate loosely typed external data at the boundary and keep internal values typed.
+- No catch-all types or unchecked conversions that bypass the type system. Check
+  arithmetic, bounds, indexing, and result state before using a value.
+- No panics, aborts, or forced unwraps in shipping code. Handle failures or propagate
+  them explicitly, preserving the failed operation and relevant input context.
+- Name every variant of a closed state. A wildcard must not hide a new case. Use
+  compiler exhaustiveness checks or check the declared state set with tests.
+
+### Diagnostics and verification
+
+- Enable every available rule and use strict compiler and type-checker settings.
+  Warnings are errors; fix their causes.
+- Exclude a rule only when it conflicts with a retained rule, the formatter, or this
+  baseline, or concerns a library or platform the project does not use. Name the rule
+  and reason in the configuration. No blanket suppressions over maintained code.
+- Other exceptions require changing the rule at the level that defines it. State the
+  exact scope and reason, and enforce that scope with a check.
+- A check must succeed and apply its configuration without warnings. Unknown settings,
+  ignored rules, and suppressed diagnostics do not establish compliance.
+- Use one documented command for project checks. Ordinary tests use synthetic inputs
+  without private data, network access, or a model. A regression check must detect the
+  faulty behavior it targets.
+
+### Function limits
+
+Apply these limits wherever tooling can measure them. Refactor functions that exceed
+them; language and project rules may lower the limits.
+
+| Measure                            | Maximum |
+| ---------------------------------- | ------- |
+| Cyclomatic or cognitive complexity | 8       |
+| Parameters                         | 5       |
+| Statements                         | 30      |
+| Branches                           | 8       |
+| Return points                      | 3       |
+
+### Tools and commits
+
+- Keep executable projects' tools in their project environment. Pin versions, commit
+  package-manager lock files, and keep duplicate tool versions consistent. The native
+  package manager remains responsible for language dependencies.
+- Scope build inputs so private material stays out of generated artifacts and tool
+  stores. Review staged paths and contents before publishing.
+- Use a short imperative commit subject, with a blank line before any explanatory
+  body. Follow the project's Git or Jujutsu workflow. Commits carry no co-author or
+  tool-generated attribution.
+
 ## Engineering principles
 
 ### Understand the problem before choosing the mechanism
